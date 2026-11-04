@@ -1,4 +1,27 @@
-# Candybars
+<p align="center">
+  <img src="images/icon.png" width="160" alt="Candybars icon: four party bars in tank blue, healer green, and DPS red, one running low" />
+</p>
+
+<h1 align="center">Candybars</h1>
+
+<p align="center">
+  <a href="https://github.com/ShadowstarIO/Umbra.Candybars/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/ShadowstarIO/Umbra.Candybars?style=flat-square&color=blue"></a>
+  <a href="https://github.com/ShadowstarIO/Umbra.Candybars/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ShadowstarIO/Umbra.Candybars/total?style=flat-square&color=blue&cacheSeconds=300"></a>
+  <a href="https://github.com/ShadowstarIO/Umbra.Candybars/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/ShadowstarIO/Umbra.Candybars/build.yml?style=flat-square"></a>
+  <img alt="Umbra toolbar plugin" src="https://img.shields.io/badge/Umbra-toolbar%20plugin-2bb3b0?style=flat-square">
+</p>
+
+<p align="center">
+  <em>One bar per person. Stack them into a party, target, or raid HUD. Built on Umbra.</em>
+</p>
+
+<p align="center">
+  <a href="#install"><b>Install</b></a> ·
+  <a href="#widgets">Widgets</a> ·
+  <a href="https://github.com/ShadowstarIO/xiv">All Shadowstar plugins</a>
+</p>
+
+---
 
 Build a party and target HUD out of Umbra bars. Each widget is one person. Stack copies on a vertical aux bar and use Umbra's Separator between raid groups.
 
