@@ -5,9 +5,9 @@
 <h1 align="center">Candybars</h1>
 
 <p align="center">
-  <a href="https://github.com/ShadowstarIO/Umbra.Candybars/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/ShadowstarIO/Umbra.Candybars?style=flat-square&color=blue"></a>
-  <a href="https://github.com/ShadowstarIO/Umbra.Candybars/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ShadowstarIO/Umbra.Candybars/total?style=flat-square&color=blue&cacheSeconds=300"></a>
-  <a href="https://github.com/ShadowstarIO/Umbra.Candybars/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/ShadowstarIO/Umbra.Candybars/build.yml?style=flat-square"></a>
+  <a href="https://github.com/XozaShadow/Umbra.Candybars/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/XozaShadow/Umbra.Candybars?style=flat-square&color=blue"></a>
+  <a href="https://github.com/XozaShadow/Umbra.Candybars/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/XozaShadow/Umbra.Candybars/total?style=flat-square&color=blue&cacheSeconds=300"></a>
+  <a href="https://github.com/XozaShadow/Umbra.Candybars/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/XozaShadow/Umbra.Candybars/build.yml?style=flat-square"></a>
   <img alt="Umbra toolbar plugin" src="https://img.shields.io/badge/Umbra-toolbar%20plugin-2bb3b0?style=flat-square">
 </p>
 
@@ -18,7 +18,7 @@
 <p align="center">
   <a href="#install"><b>Install</b></a> ·
   <a href="#widgets">Widgets</a> ·
-  <a href="https://github.com/ShadowstarIO/xiv">All Shadowstar plugins</a>
+  <a href="https://github.com/ShadowstarTech/XIV">All Shadowstar plugins</a>
 </p>
 
 ---
@@ -61,7 +61,7 @@ Party 1 and your own alliance slot are the same person. Don't place both.
 
 Umbra → Settings → Plugins:
 
-- Owner: `ShadowstarIO`
+- Owner: `XozaShadow`
 - Repository: `Umbra.Candybars`
 
-Repository: https://github.com/ShadowstarIO/Umbra.Candybars
+Repository: https://github.com/XozaShadow/Umbra.Candybars
